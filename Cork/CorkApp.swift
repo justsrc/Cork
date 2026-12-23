@@ -29,6 +29,7 @@ struct CorkApp: App
     @InjectedObservable(\.navigationManager) var navigationManager
     @InjectedObservable(\.brewfileManager) var brewfileManager: BrewfileManager
     @InjectedObservable(\.outdatedPackagesTracker) var outdatedPackagesTracker: OutdatedPackagesTracker
+    @InjectedObservable(\.warningsTracker) var warningsTracker: WarningsTracker
 
     @State var brewPackagesTracker: BrewPackagesTracker = .init()
     @State var tapTracker: TapTracker = .init()
@@ -39,6 +40,8 @@ struct CorkApp: App
 
     @Default(.demoActivatedAt) var demoActivatedAt: Date?
     @Default(.hasValidatedEmail) var hasValidatedEmail: Bool
+    
+    @Default(.appearance) var appearance: Appearance
 
     @Default(.hasFinishedOnboarding) var hasFinishedOnboarding: Bool
 
@@ -77,6 +80,7 @@ struct CorkApp: App
         Window("Main Window", id: .mainWindowID)
         {
             ContentView()
+                .preferredColorScheme(appearance.setting)
                 .sheet(isPresented: !$hasFinishedOnboarding, onDismiss: {
                     hasFinishedOnboarding = true
                 }, content: {
@@ -280,12 +284,14 @@ struct CorkApp: App
         Window("window.services", id: .servicesWindowID)
         {
             HomebrewServicesView()
+                .preferredColorScheme(appearance.setting)
         }
         .windowToolbarStyle(.unifiedCompact)
 
         Window("window.about", id: .aboutWindowID)
         {
             AboutView()
+                .preferredColorScheme(appearance.setting)
         }
         .windowResizability(.contentSize)
         .defaultPosition(.center)
@@ -298,6 +304,7 @@ struct CorkApp: App
             PackagePreview(packageToPreview: convertedMinimalPackage)
                 .navigationTitle(packageToPreview?.name(withPrecision: .precise) ?? "")
                 .environment(brewPackagesTracker)
+                .preferredColorScheme(appearance.setting)
         }
         .windowResizability(.contentSize)
         .windowToolbarStyle(.unifiedCompact)
@@ -307,6 +314,7 @@ struct CorkApp: App
             if let errorToInspect
             {
                 ErrorInspector(errorText: errorToInspect)
+                    .preferredColorScheme(appearance.setting)
             }
         }
         .windowToolbarStyle(.unifiedCompact)
@@ -316,6 +324,7 @@ struct CorkApp: App
             if let fullPackageList
             {
                 FullPackageList(packages: fullPackageList)
+                    .preferredColorScheme(appearance.setting)
             }
         }
         .windowToolbarStyle(.unifiedCompact)
@@ -325,17 +334,20 @@ struct CorkApp: App
             if let environmentVariables
             {
                 EnvironmentVariablesPreview(environmentVariablesToPreview: environmentVariables.sorted(by: { $0.key > $1.key }))
+                    .preferredColorScheme(appearance.setting)
             }
         }
 
         Window("window.downgrade", id: .corkDowngradeWindowID)
         {
             DowngradeCorkView()
+                .preferredColorScheme(appearance.setting)
         }
 
         Settings
         {
             SettingsView()
+                .preferredColorScheme(appearance.setting)
         }
         .windowResizability(.contentSize)
 
@@ -638,6 +650,18 @@ struct CorkApp: App
             }
         } label: {
             Text("debug.action.ui")
+        }
+        
+        Menu
+        {
+            Button
+            {
+                warningsTracker.insertWarning(warningToInsert: .standardError(.init(rawOutput: "DEBUG WARNING \(Int.random(in: 1...100))")))
+            } label: {
+                Text("debug.action.insert-debug-warning-into-warnings-tracker")
+            }
+        } label: {
+            Text("debug.action.packages")
         }
     }
 

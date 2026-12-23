@@ -65,6 +65,8 @@ public extension BrewPackagesTracker
                 AppConstants.shared.logger.error("Failed while loading packages: Couldn't read contents of package folder \(folderURL) with this error: \(reportedError)")
             case .failedWhileTryingToDetermineIntentionalInstallation(let folderURL, let associatedIntentionalDiscoveryError):
                 AppConstants.shared.logger.error("Failed while loading packages: Couldn't determine intentional installation status for package \(folderURL) with this error: \(associatedIntentionalDiscoveryError.localizedDescription)")
+            case .packageGotBrokenDuringUpdating(packageURL: let packageURL):
+                AppConstants.shared.logger.error("Failed while loading packages: Tried to load a package that broke during updating at URL \(packageURL)")
             }
 
             switch packageTypeToLoad
@@ -218,6 +220,16 @@ private extension BrewPackagesTracker
                 versionURL.lastPathComponent
             }
 
+            if
+                versionNamesForPackage.count == 1,
+                let singleVersionNameForPackage = versionNamesForPackage.first
+            {
+                if singleVersionNameForPackage.hasSuffix(".upgrading")
+                {
+                    return .failure(.packageGotBrokenDuringUpdating(packageURL: packageURL))
+                }
+            }
+            
             AppConstants.shared.logger.debug("Package \(packageURL.lastPathComponent) has these versions available: \(versionURLs.map { $0.absoluteString }.joined(separator: ", "))")
 
             do
@@ -309,12 +321,12 @@ private extension BrewPackagesTracker
                     switch packageURL.packageType
                     {
                     case .formula:
-                        return packageURL.directorySize
+                        return await packageURL.directorySize()
                     case .cask:
                         guard let sizeOfActualApp: Int64 = await urlToVersionUsedForDeterminingActualExecutableLocation.getActualAppSize()
                         else
                         {
-                            return packageURL.directorySize
+                            return await packageURL.directorySize()
                         }
 
                         return sizeOfActualApp
@@ -416,7 +428,7 @@ private extension URL
     /// Get the actual size of the installed app by resolving a symlink inside a version's folder and loading the size of the app from the `Applications` directory
     func getActualAppSize() async -> Int64?
     {
-        return await getUrlToActualCaskExecutable().directorySize
+        return await getUrlToActualCaskExecutable().directorySize()
     }
 }
 

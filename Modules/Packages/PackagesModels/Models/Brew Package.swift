@@ -137,7 +137,18 @@ public struct BrewPackage: Identifiable, Equatable, Hashable, Codable, Sendable,
             case .formula:
                 return .init(systemName: "apple.terminal")
             case .cask:
-                return .init(systemName: "pointer.arrow.click.2")
+                return .init(systemName: "cursor.rays")
+            }
+        }
+        
+        /// Icon for when something goes wrong with the type
+        public var iconForFailures: Image
+        {
+            switch self {
+            case .formula:
+                return .init("custom.terminal.badge.xmark")
+            case .cask:
+                return .init("custom.cursor.rays.badge.xmark")
             }
         }
 

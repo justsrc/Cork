@@ -191,7 +191,7 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
+            "state": "translated",
             "value": "%1$@ - %2$@"
           }
         },
@@ -251,13 +251,13 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
+            "state": "translated",
             "value": "%1$@ - %2$@"
           }
         },
         "zh-Hant": {
           "stringUnit": {
-            "state": "new",
+            "state": "translated",
             "value": "%1$@ - %2$@"
           }
         }
@@ -315,7 +315,7 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
+            "state": "translated",
             "value": "%1$@ → %2$@"
           }
         },
@@ -375,13 +375,13 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
+            "state": "translated",
             "value": "%1$@ → %2$@"
           }
         },
         "zh-Hant": {
           "stringUnit": {
-            "state": "new",
+            "state": "translated",
             "value": "%1$@ → %2$@"
           }
         }
@@ -439,7 +439,7 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
+            "state": "translated",
             "value": "%1$@/%2$@"
           }
         },
@@ -499,13 +499,13 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
+            "state": "translated",
             "value": "%1$@/%2$@"
           }
         },
         "zh-Hant": {
           "stringUnit": {
-            "state": "new",
+            "state": "translated",
             "value": "%1$@/%2$@"
           }
         }
@@ -1264,7 +1264,7 @@
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Načítání nejoblíbenějších balíčků… "
+            "value": "Načítání nejoblíbenějších balíčků…"
           }
         },
         "de": {
@@ -1276,13 +1276,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading top packages… "
+            "value": "Loading top packages…"
           }
         },
         "en-GB": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading top packages… "
+            "value": "Loading top packages…"
           }
         },
         "es-419": {
@@ -1330,7 +1330,7 @@
         "pa": {
           "stringUnit": {
             "state": "new",
-            "value": "Loading top packages… "
+            "value": "Loading top packages…"
           }
         },
         "pl": {
@@ -4131,7 +4131,7 @@
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "© %@ David Bureš a přispěvatelé"
+            "value": "© %@ RIKIDAR d.o.o. a přispěvatelé\nVyvinul David Bureš"
           }
         },
         "de": {
@@ -4143,7 +4143,7 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "© %@ David Bureš and contributors"
+            "value": "© %@ RIKIDAR d.o.o. and contributors\nDeveloped by David Bureš"
           }
         },
         "en-GB": {
@@ -4179,7 +4179,7 @@
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "© %@ David Bureš e contributori"
+            "value": "© %@ RIKIDAR S.r.l. e contributori\nSviluppato da David Bureš"
           }
         },
         "ja": {
@@ -4197,13 +4197,13 @@
         "pa": {
           "stringUnit": {
             "state": "new",
-            "value": "© %@ David Bureš and contributors"
+            "value": "© %@ RIKIDAR d.o.o. and contributors\nDeveloped by David Bureš"
           }
         },
         "pl": {
           "stringUnit": {
             "state": "new",
-            "value": "© %@ David Bureš and contributors"
+            "value": "© %@ RIKIDAR d.o.o. and contributors\nDeveloped by David Bureš"
           }
         },
         "pt-PT": {
@@ -4239,13 +4239,13 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "© %@ David Bureš 及其他贡献者"
+            "value": "© %@ RIKIDAR d.o.o. 及其他贡献者\n由 David Bureš 开发"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "© %@ David Bureš 等多位貢獻者"
+            "value": "© %@ RIKIDAR d.o.o. 等多位貢獻者\n由 David Bureš 開發"
           }
         }
       }
@@ -4255,7 +4255,7 @@
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "© %lld David Bureš a přispěvatelé"
+            "value": "© %lld RIKIDAR d.o.o a přispěvatelé\nVyvinul David Bureš"
           }
         },
         "de": {
@@ -4267,7 +4267,7 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "© %lld David Bureš and contributors"
+            "value": "© %lld RIKIDAR d.o.o. and contributors\nDeveloped by David Bureš"
           }
         },
         "en-GB": {
@@ -4303,7 +4303,7 @@
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "© %lld David Bureš e contributori"
+            "value": "© %lld RIKIDAR S.r.l. e contributori\nSviluppato da David Bureš"
           }
         },
         "ja": {
@@ -4321,13 +4321,13 @@
         "pa": {
           "stringUnit": {
             "state": "new",
-            "value": "© %lld David Bureš and contributors"
+            "value": "© %lld RIKIDAR d.o.o. and contributors\nDeveloped by David Bureš"
           }
         },
         "pl": {
           "stringUnit": {
             "state": "new",
-            "value": "© %lld David Bureš and contributors"
+            "value": "© %lld RIKIDAR d.o.o. and contributors\nDeveloped by David Bureš"
           }
         },
         "pt-PT": {
@@ -4363,13 +4363,137 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "© %lld David Bureš 及其他贡献者"
+            "value": "© %lld RIKIDAR d.o.o. 及其他贡献者\n由 David Bureš 开发"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "© %lld David Bureš 等多位貢獻者"
+            "value": "© %lld RIKIDAR d.o.o. 等多位貢獻者\n由 David Bureš 開發"
+          }
+        }
+      }
+    },
+    "about.eula": {
+      "localizations": {
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "[EULA](https://corkmac.app/legal/documents/en/PrivacyPolicy.docx)"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "new",
+            "value": "[EULA](https://corkmac.app/legal/documents/en/PrivacyPolicy.docx)"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "[EULA](https://corkmac.app/legal/documents/en/PrivacyPolicy.docx)"
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "new",
+            "value": "[EULA](https://corkmac.app/legal/documents/en/PrivacyPolicy.docx)"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "new",
+            "value": "[EULA](https://corkmac.app/legal/documents/en/PrivacyPolicy.docx)"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "new",
+            "value": "[EULA](https://corkmac.app/legal/documents/en/PrivacyPolicy.docx)"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "new",
+            "value": "[EULA](https://corkmac.app/legal/documents/en/PrivacyPolicy.docx)"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "new",
+            "value": "[EULA](https://corkmac.app/legal/documents/en/PrivacyPolicy.docx)"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "[EULA](https://corkmac.app/legal/documents/en/PrivacyPolicy.docx)"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "new",
+            "value": "[EULA](https://corkmac.app/legal/documents/en/PrivacyPolicy.docx)"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "new",
+            "value": "[EULA](https://corkmac.app/legal/documents/en/PrivacyPolicy.docx)"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "new",
+            "value": "[EULA](https://corkmac.app/legal/documents/en/PrivacyPolicy.docx)"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "new",
+            "value": "[EULA](https://corkmac.app/legal/documents/en/PrivacyPolicy.docx)"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "new",
+            "value": "[EULA](https://corkmac.app/legal/documents/en/PrivacyPolicy.docx)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "new",
+            "value": "[EULA](https://corkmac.app/legal/documents/en/PrivacyPolicy.docx)"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "new",
+            "value": "[EULA](https://corkmac.app/legal/documents/en/PrivacyPolicy.docx)"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "new",
+            "value": "[EULA](https://corkmac.app/legal/documents/en/PrivacyPolicy.docx)"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "new",
+            "value": "[EULA](https://corkmac.app/legal/documents/en/PrivacyPolicy.docx)"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "[最终用户许可协议](https://corkmac.app/legal/documents/en/EULA.docx)"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "[EULA](https://corkmac.app/legal/documents/en/PrivacyPolicy.docx)"
           }
         }
       }
@@ -4676,7 +4800,7 @@
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Il mio pacchetto che fornisce alcune funzionalità utili."
+            "value": "Il mio pacchetto che fornisce alcune funzionalità utili"
           }
         },
         "ja": {
@@ -5001,7 +5125,7 @@
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "[Zásady ochrany osobních údajů](https://corkmac.app/privacy-cs.html)"
+            "value": "[Zásady ochrany osobních údajů](https://corkmac.app/legal/documents/en/PrivacyPolicy.docx)"
           }
         },
         "de": {
@@ -5013,7 +5137,7 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "[Privacy policy](https://corkmac.app/privacy-en.html)"
+            "value": "[Privacy policy](https://corkmac.app/legal/documents/en/PrivacyPolicy.docx)"
           }
         },
         "en-GB": {
@@ -5043,13 +5167,13 @@
         "id": {
           "stringUnit": {
             "state": "new",
-            "value": "[Privacy policy](https://corkmac.app/privacy-en.html)"
+            "value": "[Privacy policy](https://corkmac.app/legal/documents/en/PrivacyPolicy.docx)"
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "[Politica sulla privacy](https://corkmac.app/privacy-en.html)"
+            "value": "[Politica sulla privacy](https://corkmac.app/legal/documents/en/PrivacyPolicy.docx)"
           }
         },
         "ja": {
@@ -5067,13 +5191,13 @@
         "pa": {
           "stringUnit": {
             "state": "new",
-            "value": "[Privacy policy](https://corkmac.app/privacy-en.html)"
+            "value": "[Privacy policy](https://corkmac.app/legal/documents/en/PrivacyPolicy.docx)"
           }
         },
         "pl": {
           "stringUnit": {
             "state": "new",
-            "value": "[Privacy policy](https://corkmac.app/privacy-en.html)"
+            "value": "[Privacy policy](https://corkmac.app/legal/documents/en/PrivacyPolicy.docx)"
           }
         },
         "pt-PT": {
@@ -5109,13 +5233,137 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "[隐私政策](https://corkmac.app/privacy-en.html)"
+            "value": "[隐私政策](https://corkmac.app/legal/documents/en/PrivacyPolicy.docx)"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "[隱私政策](https://corkmac.app/privacy-en.html)"
+            "value": "[隱私政策](https://corkmac.app/legal/documents/en/PrivacyPolicy.docx)"
+          }
+        }
+      }
+    },
+    "about.terms-of-service": {
+      "localizations": {
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "[Podmínky používání](https://corkmac.app/legal/documents/en/PrivacyPolicy.docx)"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "new",
+            "value": "[Terms of Service](https://corkmac.app/legal/documents/en/PrivacyPolicy.docx)"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "[Terms of Service](https://corkmac.app/legal/documents/en/PrivacyPolicy.docx)"
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "new",
+            "value": "[Terms of Service](https://corkmac.app/legal/documents/en/PrivacyPolicy.docx)"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "new",
+            "value": "[Terms of Service](https://corkmac.app/legal/documents/en/PrivacyPolicy.docx)"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "new",
+            "value": "[Terms of Service](https://corkmac.app/legal/documents/en/PrivacyPolicy.docx)"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "new",
+            "value": "[Terms of Service](https://corkmac.app/legal/documents/en/PrivacyPolicy.docx)"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "new",
+            "value": "[Terms of Service](https://corkmac.app/legal/documents/en/PrivacyPolicy.docx)"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "[Termini di Servizio](https://corkmac.app/legal/documents/en/PrivacyPolicy.docx)"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "new",
+            "value": "[Terms of Service](https://corkmac.app/legal/documents/en/PrivacyPolicy.docx)"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "new",
+            "value": "[Terms of Service](https://corkmac.app/legal/documents/en/PrivacyPolicy.docx)"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "new",
+            "value": "[Terms of Service](https://corkmac.app/legal/documents/en/PrivacyPolicy.docx)"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "new",
+            "value": "[Terms of Service](https://corkmac.app/legal/documents/en/PrivacyPolicy.docx)"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "new",
+            "value": "[Terms of Service](https://corkmac.app/legal/documents/en/PrivacyPolicy.docx)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "new",
+            "value": "[Terms of Service](https://corkmac.app/legal/documents/en/PrivacyPolicy.docx)"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "new",
+            "value": "[Terms of Service](https://corkmac.app/legal/documents/en/PrivacyPolicy.docx)"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "new",
+            "value": "[Terms of Service](https://corkmac.app/legal/documents/en/PrivacyPolicy.docx)"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "new",
+            "value": "[Terms of Service](https://corkmac.app/legal/documents/en/PrivacyPolicy.docx)"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "[服务条款](https://corkmac.app/legal/documents/en/TermsOfService.docx)"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "[服務條款](https://corkmac.app/legal/documents/en/TermsOfService.docx)"
           }
         }
       }
@@ -5548,7 +5796,7 @@
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ha reso possibile agli utenti che compilano Cork da soli di ignorare la licenza."
+            "value": "Ha reso possibile agli utenti che compilano Cork da soli di ignorare la licenza"
           }
         },
         "ja": {
@@ -9278,8 +9526,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Add"
+            "state": "translated",
+            "value": "Aggiungi"
           }
         },
         "ja": {
@@ -9338,14 +9586,14 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "Add"
+            "state": "translated",
+            "value": "添加"
           }
         },
         "zh-Hant": {
           "stringUnit": {
-            "state": "new",
-            "value": "Add"
+            "state": "translated",
+            "value": "增加"
           }
         }
       }
@@ -10294,8 +10542,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Back"
+            "state": "translated",
+            "value": "Indietro"
           }
         },
         "ja": {
@@ -10354,14 +10602,14 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "Back"
+            "state": "translated",
+            "value": "返回"
           }
         },
         "zh-Hant": {
           "stringUnit": {
-            "state": "new",
-            "value": "Back"
+            "state": "translated",
+            "value": "返回"
           }
         }
       }
@@ -11411,8 +11659,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Continue"
+            "state": "translated",
+            "value": "Continua"
           }
         },
         "ja": {
@@ -11471,14 +11719,14 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "Continue"
+            "state": "translated",
+            "value": "继续"
           }
         },
         "zh-Hant": {
           "stringUnit": {
-            "state": "new",
-            "value": "Continue"
+            "state": "translated",
+            "value": "繼續"
           }
         }
       }
@@ -11784,8 +12032,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Delete"
+            "state": "translated",
+            "value": "Elimina"
           }
         },
         "ja": {
@@ -11844,14 +12092,14 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "Delete"
+            "state": "translated",
+            "value": "删除"
           }
         },
         "zh-Hant": {
           "stringUnit": {
-            "state": "new",
-            "value": "Delete"
+            "state": "translated",
+            "value": "刪除"
           }
         }
       }
@@ -12032,8 +12280,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Download…"
+            "state": "translated",
+            "value": "Scarica…"
           }
         },
         "ja": {
@@ -12092,14 +12340,14 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "Download…"
+            "state": "translated",
+            "value": "下载…"
           }
         },
         "zh-Hant": {
           "stringUnit": {
-            "state": "new",
-            "value": "Download…"
+            "state": "translated",
+            "value": "下載…"
           }
         }
       }
@@ -12281,8 +12529,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Fix permissions…"
+            "state": "translated",
+            "value": "Ripara permessi…"
           }
         },
         "ja": {
@@ -12341,8 +12589,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "Fix permissions…"
+            "state": "translated",
+            "value": "修复权限…"
           }
         },
         "zh-Hant": {
@@ -13401,8 +13649,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Open %@"
+            "state": "translated",
+            "value": "Apri %@"
           }
         },
         "ja": {
@@ -13525,8 +13773,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Open detail for %@"
+            "state": "translated",
+            "value": "Apri dettagli per %@"
           }
         },
         "ja": {
@@ -13649,8 +13897,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Open System Settings"
+            "state": "translated",
+            "value": "Apri Impostazioni di Sistema"
           }
         },
         "ja": {
@@ -13709,8 +13957,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "Open System Settings"
+            "state": "translated",
+            "value": "打开系统设置"
           }
         },
         "zh-Hant": {
@@ -14149,8 +14397,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Preview final environment…"
+            "state": "translated",
+            "value": "Anteprima dell'ambiente finale…"
           }
         },
         "ja": {
@@ -14209,8 +14457,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "Preview final environment…"
+            "state": "translated",
+            "value": "预览最终环境…"
           }
         },
         "zh-Hant": {
@@ -14399,8 +14647,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Preview %@"
+            "state": "translated",
+            "value": "Anteprima di %@"
           }
         },
         "ja": {
@@ -14708,7 +14956,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "确定要彻底删除 %@ 吗？"
+            "value": "确定要清除 %@ 吗？"
           }
         },
         "zh-Hant": {
@@ -15267,8 +15515,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Remove quarantine…"
+            "state": "translated",
+            "value": "Rimuovi dalla quarantena…"
           }
         },
         "ja": {
@@ -15327,8 +15575,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "Remove quarantine…"
+            "state": "translated",
+            "value": "解除隔离…"
           }
         },
         "zh-Hant": {
@@ -15391,8 +15639,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Remove %@ from quarantine"
+            "state": "translated",
+            "value": "Rimuovi %@ dalla quarantena"
           }
         },
         "ja": {
@@ -15451,8 +15699,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "Remove %@ from quarantine"
+            "state": "translated",
+            "value": "解除 %@ 的隔离"
           }
         },
         "zh-Hant": {
@@ -16885,8 +17133,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Open on GitHub…"
+            "state": "translated",
+            "value": "Apri su GitHub…"
           }
         },
         "ja": {
@@ -16945,8 +17193,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "Open on GitHub…"
+            "state": "translated",
+            "value": "在 GitHub 中打开…"
           }
         },
         "zh-Hant": {
@@ -17009,8 +17257,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Select another version…"
+            "state": "translated",
+            "value": "Seleziona un'altra versione…"
           }
         },
         "ja": {
@@ -17069,8 +17317,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "Select another version…"
+            "state": "translated",
+            "value": "选择另一个版本…"
           }
         },
         "zh-Hant": {
@@ -17886,8 +18134,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Try again"
+            "state": "translated",
+            "value": "Riprova"
           }
         },
         "ja": {
@@ -17946,8 +18194,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "Try again"
+            "state": "translated",
+            "value": "重试"
           }
         },
         "zh-Hant": {
@@ -19007,8 +19255,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Couldn’t install %@ %@"
+            "state": "translated",
+            "value": "Impossibile installare %@ %@"
           }
         },
         "ja": {
@@ -19133,8 +19381,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "While this doesn’t necessarily mean %@ wasn’t installed, you should check the list of unexpected outputs below"
+            "state": "translated",
+            "value": "Sebbene ciò non significhi necessariamente che %@ non sia stato installato, dovresti controllare l'elenco di output inaspettati riportati di seguito"
           }
         },
         "ja": {
@@ -19257,8 +19505,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Package %@ was likely installed"
+            "state": "translated",
+            "value": "Il pacchetto %@ è stato probabilmente installato"
           }
         },
         "ja": {
@@ -19317,8 +19565,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "Package %@ was likely installed"
+            "state": "translated",
+            "value": "软件包 %@ 可能已经安装"
           }
         },
         "zh-Hant": {
@@ -19381,8 +19629,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Package %@ was likely installed"
+            "state": "translated",
+            "value": "Il paccketto %@ è stato probabilmente installato"
           }
         },
         "ja": {
@@ -19441,8 +19689,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "Package %@ was likely installed"
+            "state": "translated",
+            "value": "软件包 %@ 可能已经安装"
           }
         },
         "zh-Hant": {
@@ -19756,8 +20004,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Couldn’t install package"
+            "state": "translated",
+            "value": "Impossibile installare il pacchetto"
           }
         },
         "ja": {
@@ -19882,8 +20130,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Unexpected outputs"
+            "state": "translated",
+            "value": "Output inaspettati"
           }
         },
         "ja": {
@@ -20008,8 +20256,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Some unexpected outputs were encountered"
+            "state": "translated",
+            "value": "Sono stati incontrati alcuni output inaspettati"
           }
         },
         "ja": {
@@ -20941,7 +21189,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "你可以等待该进程结束，也可以强制终止。\n强制终止可能会损坏你的 Homebrew 安装。"
+            "value": "你可以等待该进程结束，也可以强制终止。\n强制终止可能会导致 Homebrew 损坏。"
           }
         },
         "zh-Hant": {
@@ -21129,8 +21377,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Package was installed outside of Homebrew"
+            "state": "translated",
+            "value": "Il pacchetto è stato installato al di fuori di Homebrew"
           }
         },
         "ja": {
@@ -21378,8 +21626,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "You can either delete the app from the Applications folder and install it as a Cask, or adopt it from Cork’s Start Page.\nIf you decide to adopt the app into Homebrew, you must first turn on App Adoption in Cork’s Settings. This option is available under “Discoverability”"
+            "state": "translated",
+            "value": "Puoi eliminare l'app dalla cartella Applicazioni e installarla come Cask, o aggiungerla a Homebrew dalla Pagina Iniziale di Cork. \nSe decidi di aggiungere l'app a Homebrew, devi prima abilitare questa funzionalità nelle Impostazioni di Cork. Questa opzione è disponibile nella sezione \"Scoperta\""
           }
         },
         "ja": {
@@ -21627,8 +21875,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Cask %1$@ conflicts with %2$@"
+            "state": "translated",
+            "value": "Il Cask %1$@ è in conflitto con %2$@"
           }
         },
         "ja": {
@@ -21751,8 +21999,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Pick one of the casks to keep"
+            "state": "translated",
+            "value": "Scegli uno dei Cask da conservare"
           }
         },
         "ja": {
@@ -21875,8 +22123,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "An already-installed Cask conflicts with the Cask you were trying to install"
+            "state": "translated",
+            "value": "Un Cask già installato è in conflitto con quello che stai provando a installare"
           }
         },
         "ja": {
@@ -21999,8 +22247,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Uninstall any Cask that shares a similar name with the Cask you were trying to install, then try again."
+            "state": "translated",
+            "value": "Disinstalla eventuali Cask che hanno un nome simile a quello che stai provando a installare, poi riprova."
           }
         },
         "ja": {
@@ -22123,8 +22371,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "The installation process encountered unexpected outputs."
+            "state": "translated",
+            "value": "Il processo di installazione ha riscontrato output inaspettati."
           }
         },
         "ja": {
@@ -22247,8 +22495,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Inspect the outputs below, then try again after you resolve the issues."
+            "state": "translated",
+            "value": "Ispeziona gli output riportati di seguito, poi riprova dopo aver risolto i problemi."
           }
         },
         "ja": {
@@ -22495,8 +22743,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Downloading %@"
+            "state": "translated",
+            "value": "Scaricando %@"
           }
         },
         "ja": {
@@ -23118,7 +23366,7 @@
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Homebrew ha terminato l’installazione di questo pacchetto prima che potesse iniziare correttamente.\nControlla l’output del comando di installazione in basso"
+            "value": "Homebrew ha terminato l’installazione di questo pacchetto \nprima che potesse iniziare correttamente.\nControlla l’output del comando di installazione in basso"
           }
         },
         "ja": {
@@ -23739,8 +23987,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Installing %@"
+            "state": "translated",
+            "value": "Installando %@"
           }
         },
         "ja": {
@@ -23988,8 +24236,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Linking %@"
+            "state": "translated",
+            "value": "Creazione collegamenti di %@"
           }
         },
         "ja": {
@@ -24484,8 +24732,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Superuser password is required to complete the install process"
+            "state": "translated",
+            "value": "La password di amministratore è richiesta per completare il processo di installazione"
           }
         },
         "ja": {
@@ -24858,8 +25106,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "There are many reasons why Homebrew might not have received your password, but it’s usually due to an unimplemented change in Homebrew itself.\nTry installing the Package again, or using the Terminal to install it."
+            "state": "translated",
+            "value": "Ci sono vari motivi per cui Homebrew potrebbe non aver ricevuto la tua password, ma solitamente è dovuto a un cambiamento non implementato in Homebrew stesso.\nProva a reinstallare il Pacchetto, o a usare il Terminale per installarlo."
           }
         },
         "ja": {
@@ -25106,8 +25354,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "The Package you’re trying to install is made for a different Mac architecture."
+            "state": "translated",
+            "value": "Il pacchetto che stai provando a installare è progettato per un'architettura Mac diversa."
           }
         },
         "ja": {
@@ -25167,7 +25415,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "你正在尝试安装的软件包是为另一种苹果电脑架构设计的。"
+            "value": "你正在尝试安装的软件包是为另一种 Mac 架构设计的。"
           }
         },
         "zh-Hant": {
@@ -25356,8 +25604,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Get in touch with the developer of the app that you’re trying to install to find out if they offer the app for you Mac’s architecture."
+            "state": "translated",
+            "value": "Contatta lo sviluppatore dell'app che stai provando a installare per scoprire se offre l'app per l'architettura del tuo Mac."
           }
         },
         "ja": {
@@ -25416,8 +25664,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "Get in touch with the developer of the app that you’re trying to install to find out if they offer the app for you Mac’s architecture."
+            "state": "translated",
+            "value": "联系你正在尝试安装的应用的开发者，确认该应用是否支持你的 Mac 架构。"
           }
         },
         "zh-Hant": {
@@ -25605,8 +25853,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "There were some unexpected Homebrew outputs, and some of them were errors.\nCheck below for more information, and decide if they seem important."
+            "state": "translated",
+            "value": "Ci sono stato alcuni output inaspettati da Homebrew, tra cui alcuni errori.\nControlla di seguito per ulteriori informazioni, e decidi se sembrano importanti."
           }
         },
         "ja": {
@@ -25665,8 +25913,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "There were some unexpected Homebrew outputs, and some of them were errors.\nCheck below for more information, and decide if they seem important."
+            "state": "translated",
+            "value": "出现了一些意外的 Homebrew 输出，且其中一些是错误。\n检查以下内容以获取更多信息，并判断它们是否重要。"
           }
         },
         "zh-Hant": {
@@ -25729,8 +25977,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "There were some unexpected Homebrew outputs.\nCheck below for more information, and decide if they seem important."
+            "state": "translated",
+            "value": "Ci sono stati alcuni output inaspettati da Homebrew.\nControlla di seguito per ulteriori informazioni, e decidi se sembrano importanti."
           }
         },
         "ja": {
@@ -25789,8 +26037,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "There were some unexpected Homebrew outputs.\nCheck below for more information, and decide if they seem important."
+            "state": "translated",
+            "value": "出现了一些意外的 Homebrew 输出。\n检查以下内容以获取更多信息，并判断它们是否重要。"
           }
         },
         "zh-Hant": {
@@ -26101,8 +26349,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "There were too many outputs to safely read the Package’s description.\nPlease check the received output for more information:\n%@"
+            "state": "translated",
+            "value": "Ci sono stati troppi output per leggere con sicurezza la descrizione del Pacchetto.\nPer favore controlla l'output per maggiori informazioni:\n%@"
           }
         },
         "ja": {
@@ -26225,8 +26473,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "There were too many outputs."
+            "state": "translated",
+            "value": "Ci sono stati troppi output."
           }
         },
         "ja": {
@@ -26351,8 +26599,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Unexpected outputs"
+            "state": "translated",
+            "value": "Output inaspettati"
           }
         },
         "ja": {
@@ -26477,8 +26725,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "There was an unexpected output"
+            "state": "translated",
+            "value": "C'è stato un output inaspettato"
           }
         },
         "ja": {
@@ -27101,8 +27349,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Couldn’t find anything"
+            "state": "translated",
+            "value": "Nessun risultato trovato"
           }
         },
         "ja": {
@@ -28469,8 +28717,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "%@ downloads"
+            "state": "translated",
+            "value": "%@ download"
           }
         },
         "ja": {
@@ -29172,7 +29420,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "您需要通过终端卸载此软件包。\n请使用下方的命令。"
+            "value": "你需要通过终端卸载此软件包。\n请使用下方的命令。"
           }
         },
         "zh-Hant": {
@@ -29298,7 +29546,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "添加 Tap"
+            "value": "添加扩展仓库"
           }
         },
         "zh-Hant": {
@@ -29733,8 +29981,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Customise tap…"
+            "state": "translated",
+            "value": "Personalizza tap…"
           }
         },
         "ja": {
@@ -29793,8 +30041,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "Customise tap…"
+            "state": "translated",
+            "value": "自定义扩展仓库…"
           }
         },
         "zh-Hant": {
@@ -29858,7 +30106,7 @@
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Riprova"
+            "value": "Prova di nuovo"
           }
         },
         "ja": {
@@ -30042,7 +30290,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "在添加 Tap %@ 时出现了错误"
+            "value": "添加扩展仓库 %@ 时出现错误"
           }
         },
         "zh-Hant": {
@@ -30478,7 +30726,7 @@
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Indirizzo tap:"
+            "value": "Host del tap"
           }
         },
         "ja": {
@@ -30538,7 +30786,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tap 链接: "
+            "value": "扩展仓库链接"
           }
         },
         "zh-Hant": {
@@ -30726,7 +30974,7 @@
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aggiungi un tap da un indirizzo esterno"
+            "value": "Aggiungi un tap da un indirizzo esterno "
           }
         },
         "ja": {
@@ -30786,7 +31034,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "使用外部链接添加 Tap"
+            "value": "使用外部链接添加 Tap "
           }
         },
         "zh-Hant": {
@@ -30910,7 +31158,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "添加 Tap %@"
+            "value": "添加 %@ 中"
           }
         },
         "zh-Hant": {
@@ -31034,7 +31282,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "未输入 Tap 名称"
+            "value": "未输入扩展仓库名称"
           }
         },
         "zh-Hant": {
@@ -31158,7 +31406,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "你未输入任何 Tap 名称"
+            "value": "你未输入任何扩展仓库名称"
           }
         },
         "zh-Hant": {
@@ -31221,8 +31469,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Invalid Tap host"
+            "state": "translated",
+            "value": "Host del tap invalido"
           }
         },
         "ja": {
@@ -31281,8 +31529,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "Invalid Tap host"
+            "state": "translated",
+            "value": "无效的扩展仓库链接"
           }
         },
         "zh-Hant": {
@@ -31345,8 +31593,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "This Tap host doesn’t exist. Try a different one."
+            "state": "translated",
+            "value": "Questo host del Tap non esiste. Provane uno differente."
           }
         },
         "ja": {
@@ -31405,8 +31653,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "This Tap host doesn’t exist. Try a different one."
+            "state": "translated",
+            "value": "扩展仓库链接不存在。请尝试其他链接。"
           }
         },
         "zh-Hant": {
@@ -31469,8 +31717,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Invalid Tap name"
+            "state": "translated",
+            "value": "Nome del Tap invalido"
           }
         },
         "ja": {
@@ -31529,8 +31777,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "Invalid Tap name"
+            "state": "translated",
+            "value": "无效的扩展仓库名称"
           }
         },
         "zh-Hant": {
@@ -31654,7 +31902,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tap 名称需要包含斜杠"
+            "value": "扩展仓库名称需要斜杠"
           }
         },
         "zh-Hant": {
@@ -31778,7 +32026,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tap 名称必须包含斜杠"
+            "value": "扩展仓库名称必须包含斜杠"
           }
         },
         "zh-Hant": {
@@ -31966,8 +32214,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Couldn’t create pattern for reading the Package’s description."
+            "state": "translated",
+            "value": "Impossibile creare il pattern per leggere la descrizione del Pacchetto."
           }
         },
         "ja": {
@@ -32026,8 +32274,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "Couldn’t create pattern for reading the Package’s description."
+            "state": "translated",
+            "value": "无法创建用于读取软件包简介的正则规则。"
           }
         },
         "zh-Hant": {
@@ -32400,7 +32648,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Couldn’t adopt %@"
+            "value": "无法接管 %@"
           }
         },
         "zh-Hant": {
@@ -32525,7 +32773,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Finished adopting %@"
+            "value": "已完成对 %@ 的接管"
           }
         },
         "zh-Hant": {
@@ -32650,7 +32898,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "This package can now be updated through Homebrew"
+            "value": "这个软件现在可以通过 Homebrew 更新了"
           }
         },
         "zh-Hant": {
@@ -32775,7 +33023,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Adopting %@…"
+            "value": "正在接管 %@…"
           }
         },
         "zh-Hant": {
@@ -32899,7 +33147,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ignored adoptable apps"
+            "value": "忽略的可接管应用"
           }
         },
         "zh-Hant": {
@@ -33025,7 +33273,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Adoptable apps"
+            "value": "可接管的应用"
           }
         },
         "zh-Hant": {
@@ -34022,7 +34270,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "请确保已授权 Cork 访问您的文稿文件夹"
+            "value": "请确保已授权 Cork 访问你的“文稿”文件夹"
           }
         },
         "zh-Hant": {
@@ -36876,7 +37124,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "你的 Mac 没有连接到互联网。\n请检查你的网络设置"
+            "value": "你的 Mac 没有连接到互联网。请检查你的网络设置。"
           }
         },
         "zh-Hant": {
@@ -38431,7 +38679,7 @@
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hai ancora dei pacchetti installati da %@\nDisinstallali e riprova"
+            "value": "I pacchetti %@ sono ancora installati da qusto tap.\nDisinstallali e riprova"
           }
         },
         "ja": {
@@ -38491,7 +38739,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "你还有从 %@ 安装的软件包\n请卸载它们并重试"
+            "value": "软件包 %@ 仍是从此扩展仓库安装的\n请卸载后重试"
           }
         },
         "zh-Hant": {
@@ -38664,10 +38912,16 @@
         "it": {
           "variations": {
             "plural": {
+              "many": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Hai ancora %2$lld pacchetti installati da questo tap che devono essere disinstallati prima di poter rimuovere questo tap:\n\n%1$@"
+                }
+              },
               "one": {
                 "stringUnit": {
-                  "state": "new",
-                  "value": "You have %2$lld package installed from this tap that needs to be uninstalled before you can remove this tap:\n\n%1$@"
+                  "state": "translated",
+                  "value": "Hai ancora %2$lld pacchetto installato da questo tap che deve essere disinstallato prima di poter rimuovere questo tap:\n\n%1$@"
                 }
               },
               "other": {
@@ -38852,8 +39106,8 @@
               },
               "other": {
                 "stringUnit": {
-                  "state": "new",
-                  "value": "You have %2$lld packages installed from this tap that need to be uninstalled before you can remove this tap:\n\n%1$@"
+                  "state": "translated",
+                  "value": "你还有 %2$lld 个软件包从此扩展仓库安装，需要先卸载才能移除此扩展仓库：\n\n%1$@"
                 }
               }
             }
@@ -38932,8 +39186,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "You still have some packages installed from this tap.\nOpen the tap detail to learn more."
+            "state": "translated",
+            "value": "Hai ancora alcuni pacchetti installati da questo tap.\nApri i dettagli del tap per saperne di più."
           }
         },
         "ja": {
@@ -38992,8 +39246,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "You still have some packages installed from this tap.\nOpen the tap detail to learn more."
+            "state": "translated",
+            "value": "你还有一些从此扩展仓库安装的软件包。\n打开扩展仓库详情以了解更多。"
           }
         },
         "zh-Hant": {
@@ -39365,7 +39619,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "你可以在没有通知的情况下继续使用 Cork"
+            "value": "你可以在不显示通知的情况下继续使用 Cork"
           }
         },
         "zh-Hant": {
@@ -40049,8 +40303,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Couldn’t remove quarantine"
+            "state": "translated",
+            "value": "Impossibile rimuovere la quarantena"
           }
         },
         "ja": {
@@ -40109,8 +40363,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "Couldn’t remove quarantine"
+            "state": "translated",
+            "value": "无法解除隔离"
           }
         },
         "zh-Hant": {
@@ -40358,7 +40612,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "无法读取 Tap 信息"
+            "value": "无法读取扩展仓库信息"
           }
         },
         "zh-Hant": {
@@ -40482,7 +40736,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "无法访问包含 Tap 的文件夹"
+            "value": "无法访问存放扩展仓库的文件夹"
           }
         },
         "zh-Hant": {
@@ -41350,7 +41604,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Adding %@"
+            "value": "添加 %@ 中"
           }
         },
         "zh-Hant": {
@@ -41849,7 +42103,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "备份 Homebrew..."
+            "value": "备份 Homebrew…"
           }
         },
         "zh-Hant": {
@@ -42221,7 +42475,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "正在从备份恢复..."
+            "value": "正在从备份恢复…"
           }
         },
         "zh-Hant": {
@@ -42605,6 +42859,7 @@
       }
     },
     "debug.action.insert-debug-element-into-outdated-package-tracker": {},
+    "debug.action.insert-debug-warning-into-warnings-tracker": {},
     "debug.action.licensing": {
       "localizations": {
         "cs": {
@@ -42729,6 +42984,7 @@
         }
       }
     },
+    "debug.action.packages": {},
     "debug.action.reset-license-state": {
       "localizations": {
         "cs": {
@@ -43278,8 +43534,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Cork is an independent product not affiliated with Homebrew."
+            "state": "translated",
+            "value": "Cork è un prodotto indipendente non affiliato con Homebrew."
           }
         },
         "ja": {
@@ -43338,8 +43594,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "Cork is an independent product not affiliated with Homebrew."
+            "state": "translated",
+            "value": "Cork 是独立产品，与 Homebrew 无隶属关系。"
           }
         },
         "zh-Hant": {
@@ -43403,8 +43659,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Couldn’t read information about the downloaded app: %@"
+            "state": "translated",
+            "value": "Impossibile leggere informazioni sull'app scaricata: %@"
           }
         },
         "ja": {
@@ -43463,8 +43719,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "Couldn’t read information about the downloaded app: %@"
+            "state": "translated",
+            "value": "无法读取已下载应用的信息: %@"
           }
         },
         "zh-Hant": {
@@ -43528,8 +43784,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Couldn’t unzip the downloaded app archive: %@"
+            "state": "translated",
+            "value": "Impossibile estrarre l'archivio dell'app scaricata: %@"
           }
         },
         "ja": {
@@ -43588,8 +43844,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "Couldn’t unzip the downloaded app archive: %@"
+            "state": "translated",
+            "value": "无法解压已下载的应用压缩包: %@"
           }
         },
         "zh-Hant": {
@@ -43653,8 +43909,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Couldn’t download the selected older version"
+            "state": "translated",
+            "value": "Impossibile scaricare la versione precedente selezionata"
           }
         },
         "ja": {
@@ -43713,8 +43969,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "Couldn’t download the selected older version"
+            "state": "translated",
+            "value": "无法下载所选的旧版本"
           }
         },
         "zh-Hant": {
@@ -43777,8 +44033,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Drag the app to your preferred location:"
+            "state": "translated",
+            "value": "Trascina l'app nella posizione che desideri:"
           }
         },
         "ja": {
@@ -43837,8 +44093,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "Drag the app to your preferred location:"
+            "state": "translated",
+            "value": "将应用拖动到你喜欢的位置："
           }
         },
         "zh-Hant": {
@@ -43901,8 +44157,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Couldn’t load available Cork versions"
+            "state": "translated",
+            "value": "Impossibile caricare le versioni di Cork disponibili"
           }
         },
         "ja": {
@@ -43961,8 +44217,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "Couldn’t load available Cork versions"
+            "state": "translated",
+            "value": "无法加载可用的 Cork 版本"
           }
         },
         "zh-Hant": {
@@ -44025,8 +44281,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Downgrade Cork…"
+            "state": "translated",
+            "value": "Scarica una versione precedente di Cork…"
           }
         },
         "ja": {
@@ -44085,8 +44341,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "Downgrade Cork…"
+            "state": "translated",
+            "value": "降级 Cork…"
           }
         },
         "zh-Hant": {
@@ -44149,8 +44405,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Available versions"
+            "state": "translated",
+            "value": "Versioni disponibili"
           }
         },
         "ja": {
@@ -44209,8 +44465,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "Available versions"
+            "state": "translated",
+            "value": "可用版本"
           }
         },
         "zh-Hant": {
@@ -44273,8 +44529,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Older version was successfully downloaded"
+            "state": "translated",
+            "value": "La versione precedente è stata scaricata con successo"
           }
         },
         "ja": {
@@ -44333,8 +44589,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "Older version was successfully downloaded"
+            "state": "translated",
+            "value": "旧版本已成功下载"
           }
         },
         "zh-Hant": {
@@ -44398,8 +44654,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "downloading"
+            "state": "translated",
+            "value": "download in corso"
           }
         },
         "ja": {
@@ -44646,8 +44902,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "App is already installed at %@"
+            "state": "translated",
+            "value": "L'app è già installata in %@"
           }
         },
         "ja": {
@@ -44706,8 +44962,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "App is already installed at %@"
+            "state": "translated",
+            "value": "应用已经在 %@ 下安装"
           }
         },
         "zh-Hant": {
@@ -45705,7 +45961,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "error.data-downloading.couldnt-execute-request.%@"
+            "value": "无法执行请求：%@"
           }
         },
         "zh-Hant": {
@@ -45769,7 +46025,7 @@
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Il server Homebrew ha restituito il codice risposta errato: %lld"
+            "value": "Il server ha restituito il codice risposta errato: %lld"
           }
         },
         "ja": {
@@ -45829,7 +46085,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Homebrew 服务器返回错误 %lld"
+            "value": "服务器返回错误代码: %lld"
           }
         },
         "zh-Hant": {
@@ -45893,7 +46149,7 @@
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Il server Homebrew ha restituito il codice risposta errato e non è stato possibile leggere quello fornito"
+            "value": "Il server ha restituito il codice risposta errato e non è stato possibile leggere quello fornito"
           }
         },
         "ja": {
@@ -45953,7 +46209,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Homebrew 服务器返回未知错误"
+            "value": "服务器返回未知错误代码"
           }
         },
         "zh-Hant": {
@@ -46264,8 +46520,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Download timed out"
+            "state": "translated",
+            "value": "Tempo per il download scaduto"
           }
         },
         "ja": {
@@ -46324,8 +46580,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "Download timed out"
+            "state": "translated",
+            "value": "下载超时"
           }
         },
         "zh-Hant": {
@@ -46697,7 +46953,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "无法从 Homebrew 中解码 JSON 响应:\\n%@"
+            "value": "无法从 Homebrew 中解码 JSON 响应:\n%@"
           }
         },
         "zh-Hant": {
@@ -47381,8 +47637,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "There was no information about the Tap in the output"
+            "state": "translated",
+            "value": "Non ci sono informazioni sul Tap nell'output"
           }
         },
         "ja": {
@@ -47441,8 +47697,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "There was no information about the Tap in the output"
+            "state": "translated",
+            "value": "输出中没有关于这个拓展仓库的信息"
           }
         },
         "zh-Hant": {
@@ -48682,7 +48938,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "无法使用内置的 JSON 解码器对 %@ 进行解码"
+            "value": "无法使用内置的 JSON 解码器解码提供的数据： %@"
           }
         },
         "zh-Hant": {
@@ -49554,7 +49810,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "无法加载软件包 %@ (%@):  %@"
+            "value": "无法加载软件包 %@ (%@): \n%@"
           }
         },
         "zh-Hant": {
@@ -49926,7 +50182,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "无法加载 Tap"
+            "value": "无法加载扩展仓库"
           }
         },
         "zh-Hant": {
@@ -50175,7 +50431,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "所提供的路径指向 Cask 文件夹本身，并非指向软件包。你的 Homebrew 程序损坏，这并非是 Cork 的问题"
+            "value": "所提供的路径指向 Cask 文件夹本身而非软件包。\n你的 Homebrew 已损坏，这不是 Cork 的问题"
           }
         },
         "zh-Hant": {
@@ -50300,7 +50556,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "所提供的路径指向 Formula 文件夹本身，并非指向软件包。你的 Homebrew 程序损坏，这并非是 Cork 的问题"
+            "value": "所提供的路径指向 Formula 文件夹本身而非软件包。\n你的 Homebrew 已损坏，这不是 Cork 的问题"
           }
         },
         "zh-Hant": {
@@ -50561,6 +50817,130 @@
         }
       }
     },
+    "error.package-loading.package-%@-broke-during-updating": {
+      "localizations": {
+        "cs": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Package %@ got broken by a failed update process"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Package %@ got broken by a failed update process"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Package %@ got broken by a failed update process"
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Package %@ got broken by a failed update process"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Package %@ got broken by a failed update process"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Package %@ got broken by a failed update process"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Package %@ got broken by a failed update process"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Package %@ got broken by a failed update process"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il pacchetto %@ è stato danneggiato da un processo di aggiornamento fallito"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Package %@ got broken by a failed update process"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Package %@ got broken by a failed update process"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Package %@ got broken by a failed update process"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Package %@ got broken by a failed update process"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Package %@ got broken by a failed update process"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Package %@ got broken by a failed update process"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Package %@ got broken by a failed update process"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Package %@ got broken by a failed update process"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Package %@ got broken by a failed update process"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Package %@ got broken by a failed update process"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Package %@ got broken by a failed update process"
+          }
+        }
+      }
+    },
     "error.package-loading.standard-error-not-empty.%@": {
       "localizations": {
         "cs": {
@@ -50674,7 +51054,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Homebrew 返回 JSON 包含以下错误: %@"
+            "value": "Homebrew 返回 JSON 包含以下错误: \n%@"
           }
         },
         "zh-Hant": {
@@ -51109,8 +51489,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "A required post-install step failed: %@"
+            "state": "translated",
+            "value": "Un passaggio post-installazione richiesto è fallito: %@"
           }
         },
         "ja": {
@@ -51169,8 +51549,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "A required post-install step failed: %@"
+            "state": "translated",
+            "value": "安装后的一个必要步骤运行失败: %@"
           }
         },
         "zh-Hant": {
@@ -52351,8 +52731,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Homebrew provided no information to read in the output"
+            "state": "translated",
+            "value": "Homebrew non ha fornito alcuna informazione da leggere nell'output"
           }
         },
         "ja": {
@@ -52411,8 +52791,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "Homebrew provided no information to read in the output"
+            "state": "translated",
+            "value": "Homebrew 在输出中未提供用于阅读的信息"
           }
         },
         "zh-Hant": {
@@ -52475,8 +52855,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Homebrew didn’t return any JSON data"
+            "state": "translated",
+            "value": "Homebrew non ha fornito alcun dato JSON"
           }
         },
         "ja": {
@@ -52535,8 +52915,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "Homebrew didn’t return any JSON data"
+            "state": "translated",
+            "value": "Homebrew 没有返回任何 JSON 数据"
           }
         },
         "zh-Hant": {
@@ -52660,7 +53040,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "无法移除 Tap %@ (输出: %@ )"
+            "value": "无法移除扩展仓库 %@ (输出: %@ )"
           }
         },
         "zh-Hant": {
@@ -52723,8 +53103,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Removal of tap %1$@ blocked by %2$@"
+            "state": "translated",
+            "value": "Rimozione del tap %1$@ bloccata da %2$@"
           }
         },
         "ja": {
@@ -52783,8 +53163,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "Removal of tap %1$@ blocked by %2$@"
+            "state": "translated",
+            "value": "移除扩展仓库 %1$@ 时被 %2$@ 锁定"
           }
         },
         "zh-Hant": {
@@ -52847,8 +53227,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Couldn’t remove %@ because unknown packages from it are still installed"
+            "state": "translated",
+            "value": "Impossibile rimuovere %@ perché sono ancora installati dei pacchetti sconosciuti da questo tap"
           }
         },
         "ja": {
@@ -52907,8 +53287,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "Couldn’t remove %@ because unknown packages from it are still installed"
+            "state": "translated",
+            "value": "无法移除 %@ ，因为其中仍有未知软件包处于安装状态"
           }
         },
         "zh-Hant": {
@@ -52971,8 +53351,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "The loading process was unexpectedly terminated"
+            "state": "translated",
+            "value": "Il processo di caricamento è stato terminato inaspettatamente"
           }
         },
         "ja": {
@@ -53031,8 +53411,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "The loading process was unexpectedly terminated"
+            "state": "translated",
+            "value": "加载过程被意外中止"
           }
         },
         "zh-Hant": {
@@ -53095,8 +53475,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Terminal is required to install this Package"
+            "state": "translated",
+            "value": "Per installare questo pacchetto è richiesto il terminale"
           }
         },
         "ja": {
@@ -53155,8 +53535,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "Terminal is required to install this Package"
+            "state": "translated",
+            "value": "安装此软件包需要终端"
           }
         },
         "zh-Hant": {
@@ -53528,7 +53908,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "无法下载上层包"
+            "value": "无法下载热门软件包"
           }
         },
         "zh-Hant": {
@@ -53715,8 +54095,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Some packages might have files that are not usually accessible.\nFor Cork to manage them properly, it needs your permission."
+            "state": "translated",
+            "value": "Alcuni pacchetti potrebbero avere files che solitamente non sono accessibili.\nCork ha bisogno del tuo permesso per gestirli adeguatamente."
           }
         },
         "ja": {
@@ -53775,8 +54155,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "Some packages might have files that are not usually accessible.\nFor Cork to manage them properly, it needs your permission."
+            "state": "translated",
+            "value": "某些软件包的文件通常无法访问。\n要让 Cork 正常管理这些软件包，需要你授予权限。"
           }
         },
         "zh-Hant": {
@@ -53840,8 +54220,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Drag the icon below into „Full Disk Access“ pane of System Settings."
+            "state": "translated",
+            "value": "Trascina l'icona di seguito nel pannello \"Accesso completo al disco\" delle Impostazioni di Sistema."
           }
         },
         "ja": {
@@ -53900,8 +54280,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "Drag the icon below into „Full Disk Access“ pane of System Settings."
+            "state": "translated",
+            "value": "拖动下方的图标到系统设置的“完全磁盘访问权限”面板。"
           }
         },
         "zh-Hant": {
@@ -53965,8 +54345,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Open System Settings"
+            "state": "translated",
+            "value": "Apri Impostazioni di Sistema"
           }
         },
         "ja": {
@@ -54025,8 +54405,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "Open System Settings"
+            "state": "translated",
+            "value": "打开系统设置"
           }
         },
         "zh-Hant": {
@@ -54089,8 +54469,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Step 1"
+            "state": "translated",
+            "value": "Passaggio 1"
           }
         },
         "ja": {
@@ -54149,8 +54529,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "Step 1"
+            "state": "translated",
+            "value": "第 1 步"
           }
         },
         "zh-Hant": {
@@ -54213,8 +54593,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Drag Cork into System Settings"
+            "state": "translated",
+            "value": "Trascina Cork nelle Impostazioni di Sistema"
           }
         },
         "ja": {
@@ -54273,8 +54653,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "Drag Cork into System Settings"
+            "state": "translated",
+            "value": "拖动 Cork 到系统设置"
           }
         },
         "zh-Hant": {
@@ -54337,8 +54717,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Step 2"
+            "state": "translated",
+            "value": "Passaggio 2"
           }
         },
         "ja": {
@@ -54397,8 +54777,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "Step 2"
+            "state": "translated",
+            "value": "第 2 步"
           }
         },
         "zh-Hant": {
@@ -54461,8 +54841,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Cork needs additional permissions to manage your packages"
+            "state": "translated",
+            "value": "Cork ha bisogno di permessi aggiuntivi per gestire i tuoi pacchetti"
           }
         },
         "ja": {
@@ -54521,8 +54901,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "Cork needs additional permissions to manage your packages"
+            "state": "translated",
+            "value": "Cork 需要额外的权限来管理你的软件包"
           }
         },
         "zh-Hant": {
@@ -54585,8 +54965,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Fix Cork Permissions"
+            "state": "translated",
+            "value": "Ripara i permessi di Cork"
           }
         },
         "ja": {
@@ -54645,8 +55025,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "Fix Cork Permissions"
+            "state": "translated",
+            "value": "修复 Cork 权限"
           }
         },
         "zh-Hant": {
@@ -55018,7 +55398,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "When a new adoptable app becomes available, this section will automatically re-appear.\n\nYou can show the section again at any time in the “Discoverability“ tab of Cork’s Settings"
+            "value": "当有新的可接管应用出现时，此区域会自动出现\n\n你也可以随时在 Cork 设置的 “探索” 标签页中重新显示此区域"
           }
         },
         "zh-Hant": {
@@ -55142,7 +55522,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Are you sure you want to hide the Adoptable Packages section?"
+            "value": "确定要隐藏“可接管应用”区域吗？"
           }
         },
         "zh-Hant": {
@@ -57314,8 +57694,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Warnings..."
+            "state": "translated",
+            "value": "Avvertenze..."
           }
         },
         "ja": {
@@ -57374,8 +57754,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "Warnings..."
+            "state": "translated",
+            "value": "警告..."
           }
         },
         "zh-Hant": {
@@ -57438,8 +57818,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "These warnings tell you about something going wrong with Homebrew itself.\nDo not report what you see here to Cork, read the warnings to learn more about where to report them."
+            "state": "translated",
+            "value": "Queste avvertenze comunicano che qualcosa va storto con Homebrew stesso.\nNon segnalare ciò che vedi qui a Cork, leggi le avvertenze per scoprire dove segnalarle."
           }
         },
         "ja": {
@@ -57498,8 +57878,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "These warnings tell you about something going wrong with Homebrew itself.\nDo not report what you see here to Cork, read the warnings to learn more about where to report them."
+            "state": "translated",
+            "value": "这些警告说明 Homebrew 自身发生问题。\n请勿将其报告给 Cork；请阅读警告，了解应报告至何处。"
           }
         },
         "zh-Hant": {
@@ -57623,7 +58003,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "感谢你对 Cork 的支持!"
+            "value": "感谢您支持 Cork！"
           }
         },
         "zh-Hant": {
@@ -58119,7 +58499,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "你购买 Cork 的电子邮件"
+            "value": "购买 Cork 时你所使用的电子邮箱地址:"
           }
         },
         "zh-Hant": {
@@ -59112,7 +59492,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "许可证..."
+            "value": "许可证…"
           }
         },
         "zh-Hant": {
@@ -59416,16 +59796,22 @@
         "it": {
           "variations": {
             "plural": {
+              "many": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld pacchetti orfani sono stati rimossi"
+                }
+              },
               "one": {
                 "stringUnit": {
-                  "state": "new",
-                  "value": "One orphaned package was removed"
+                  "state": "translated",
+                  "value": "Un pacchetto orfano è stato rimosso"
                 }
               },
               "other": {
                 "stringUnit": {
-                  "state": "new",
-                  "value": "%lld orphaned packages were removed"
+                  "state": "translated",
+                  "value": "%lld pacchetti orfani sono stati rimossi"
                 }
               }
             }
@@ -59685,8 +60071,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "This action was not performed"
+            "state": "translated",
+            "value": "Questa azione non è stata compiuta"
           }
         },
         "ja": {
@@ -59933,8 +60319,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Couldn’t determine how much space was freed"
+            "state": "translated",
+            "value": "Impossibile determinare quanto spazio è stato liberato"
           }
         },
         "ja": {
@@ -60431,8 +60817,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Show problems"
+            "state": "translated",
+            "value": "Mostra problemi"
           }
         },
         "ja": {
@@ -61868,7 +62254,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "因 %@ 没有更新，部分缓存未被清除"
+            "value": "因 %@ 未更新，部分缓存未被清除"
           }
         },
         "zh-Hant": {
@@ -62253,7 +62639,7 @@
               "other": {
                 "stringUnit": {
                   "state": "translated",
-                  "value": "由于 %@ 和其他 %lld 个软件包未更新，某些缓存未被清除"
+                  "value": "因 %@ 和其他 %lld 个软件包未更新，部分缓存未被清除"
                 }
               }
             }
@@ -63822,7 +64208,7 @@
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Avvia"
+            "value": "Avvia manutenzione…"
           }
         },
         "ja": {
@@ -63882,7 +64268,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "开始"
+            "value": "开始维护…"
           }
         },
         "zh-Hant": {
@@ -64144,7 +64530,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Adding apps failed"
+            "value": "添加应用失败"
           }
         },
         "zh-Hant": {
@@ -64459,8 +64845,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Version %@ is required, but version %@ is installed"
+            "state": "translated",
+            "value": "È richiesta la versione %@, ma è installata la versione %@"
           }
         },
         "ja": {
@@ -64583,8 +64969,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Couldn’t read the selected adoption candidate for %@"
+            "state": "translated",
+            "value": "Impossibile leggere il candidato per l'adozione selezionato per %@"
           }
         },
         "ja": {
@@ -64643,8 +65029,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "Couldn’t read the selected adoption candidate for %@"
+            "state": "translated",
+            "value": "无法读取为 %@ 选定的接管候选项"
           }
         },
         "zh-Hant": {
@@ -64710,7 +65096,7 @@
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ci sono stati errori nell’aggiunta delle app selezionate a Homebrew"
+            "value": "Ci sono stati errori nell’aggiunta delle app selezionate a Homebrew."
           }
         },
         "ja": {
@@ -64770,7 +65156,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "There were errors when adding the selected apps to Homebrew."
+            "value": "添加选定应用到 Homebrew 时发生问题。"
           }
         },
         "zh-Hant": {
@@ -64896,7 +65282,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "All selected apps were added to Homebrew"
+            "value": "选定应用均已添加至 Homebrew"
           }
         },
         "zh-Hant": {
@@ -65022,7 +65408,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "You can now update the added apps through Homebrew"
+            "value": "你现在可以用 Homebrew 更新已添加的应用了"
           }
         },
         "zh-Hant": {
@@ -65148,7 +65534,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Adding some apps failed"
+            "value": "添加某些应用时失败"
           }
         },
         "zh-Hant": {
@@ -65274,7 +65660,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Some apps were successfully added to Homebrew, but some encountered errors.\nSee below for more information."
+            "value": "一些应用成功添加至 Homebrew，还有一些遇到问题。\n查看以下内容以获取更多信息。"
           }
         },
         "zh-Hant": {
@@ -65400,7 +65786,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "App adoption"
+            "value": "应用接管"
           }
         },
         "zh-Hant": {
@@ -66151,7 +66537,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "添加 Tap"
+            "value": "添加扩展仓库"
           }
         },
         "zh-Hant": {
@@ -66276,7 +66662,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "添加 Tap"
+            "value": "添加一个新的扩展仓库"
           }
         },
         "zh-Hant": {
@@ -67416,7 +67802,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "管理服务..."
+            "value": "管理服务…"
           }
         },
         "zh-Hant": {
@@ -67664,7 +68050,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "导出 Homebrew 备份"
+            "value": "导出 Homebrew 备份…"
           }
         },
         "zh-Hant": {
@@ -67788,7 +68174,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "从备份恢复..."
+            "value": "从备份恢复…"
           }
         },
         "zh-Hant": {
@@ -68533,7 +68919,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "添加 Tap…"
+            "value": "添加扩展仓库…"
           }
         },
         "zh-Hant": {
@@ -69153,7 +69539,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "打开服务管理器..."
+            "value": "打开服务管理器…"
           }
         },
         "zh-Hant": {
@@ -71412,7 +71798,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tap 功能"
+            "value": "扩展仓库功能"
           }
         },
         "zh-Hant": {
@@ -74016,7 +74402,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tap 详细信息"
+            "value": "扩展仓库详细信息"
           }
         },
         "zh-Hant": {
@@ -74514,7 +74900,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "显示入门体验..."
+            "value": "显示入门体验…"
           }
         },
         "zh-Hant": {
@@ -74530,7 +74916,7 @@
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nastavme si Cork"
+            "value": "Nastavme si Cork."
           }
         },
         "de": {
@@ -74578,7 +74964,7 @@
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Di’ ciao alle app del mondo"
+            "value": "Iniziamo con la configurazione."
           }
         },
         "ja": {
@@ -74638,7 +75024,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "对全世界的软件说哈喽"
+            "value": "让我们开始设置。"
           }
         },
         "zh-Hant": {
@@ -74888,7 +75274,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Disable adoption"
+            "value": "取消接管"
           }
         },
         "zh-Hant": {
@@ -75012,7 +75398,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "This action cannot be undone"
+            "value": "此操作无法被撤销"
           }
         },
         "zh-Hant": {
@@ -75138,7 +75524,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Are you sure you want to add %lld of your installed apps to Homebrew?"
+            "value": "确定要添加 %lld 个已安装应用到 Homebrew 吗?"
           }
         },
         "zh-Hant": {
@@ -75449,8 +75835,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "The app linked to this Cask is quarantined"
+            "state": "translated",
+            "value": "L'app collegata a questo Cask è in quarantena"
           }
         },
         "ja": {
@@ -75509,8 +75895,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "The app linked to this Cask is quarantined"
+            "state": "translated",
+            "value": "此 Cask 关联的应用已被隔离"
           }
         },
         "zh-Hant": {
@@ -75526,7 +75912,7 @@
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Karanténa chrání váš Mac před viry.\nPokud aplikaci sami z karantény odstraníte, jste plně zodpovědní za to, co s vašim systémem udělá."
+            "value": "Karanténa chrání váš Mac před viry.\\nPokud aplikaci sami z karantény odstraníte, jste plně zodpovědní za to, co s vašim systémem udělá."
           }
         },
         "de": {
@@ -75573,8 +75959,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Quarantine is a safety feature designed to protect you from viruses.\\nBy removing the app from quarantine, you take full responsibility for what the app might do to your Mac."
+            "state": "translated",
+            "value": "La quarantena è una funzionalità di sicurezza progettata per proteggerti dai virus.\\nRimuovendo l'app dalla quarantena, ti assumi la piena responsabilità per ciò che l'app potrebbe fare al tuo Mac."
           }
         },
         "ja": {
@@ -75633,8 +76019,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "Quarantine is a safety feature designed to protect you from viruses.\\nBy removing the app from quarantine, you take full responsibility for what the app might do to your Mac."
+            "state": "translated",
+            "value": "“隔离”是一项安全功能，旨在保护你的 Mac 免受病毒侵害。\\n解除对该 App 的隔离后，该 App 可能对 Mac 造成的任何影响均由你自行承担。"
           }
         },
         "zh-Hant": {
@@ -75697,8 +76083,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Are you sure you want to remove the linked app from quarantine?"
+            "state": "translated",
+            "value": "Sei sicuro di voler rimuovere l'app collegata dalla quarantena?"
           }
         },
         "ja": {
@@ -75757,8 +76143,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "Are you sure you want to remove the linked app from quarantine?"
+            "state": "translated",
+            "value": "确定要对此关联应用解除隔离吗？"
           }
         },
         "zh-Hant": {
@@ -75821,8 +76207,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "To resolve this warning, try opening the app. Then reopen the Cask detail.\nIf the warning does not disappear, try forcefully removing the app from system quarantine."
+            "state": "translated",
+            "value": "Per risolvere questo avviso, prova a riaprire l'app. Poi riapri i dettagli del Cask.\nSe l'avviso persiste, prova a rimuovere l'app forzatamente dalla quarantena di sistema."
           }
         },
         "ja": {
@@ -75881,8 +76267,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "To resolve this warning, try opening the app. Then reopen the Cask detail.\nIf the warning does not disappear, try forcefully removing the app from system quarantine."
+            "state": "translated",
+            "value": "如欲解决此警告，尝试打开此应用，然后重新打开图形化应用详情。\n如果警告没有消失，尝试强制解除此应用的系统隔离。"
           }
         },
         "zh-Hant": {
@@ -76006,7 +76392,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "查看警告"
+            "value": "查看警告…"
           }
         },
         "zh-Hant": {
@@ -76567,8 +76953,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Dependency of..."
+            "state": "translated",
+            "value": "Dipendenza di..."
           }
         },
         "ja": {
@@ -76628,7 +77014,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "依赖于..."
+            "value": "被依赖..."
           }
         },
         "zh-Hant": {
@@ -76691,8 +77077,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Dependants"
+            "state": "translated",
+            "value": "Pacchetti dipendenti"
           }
         },
         "ja": {
@@ -76751,8 +77137,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "Dependants"
+            "state": "translated",
+            "value": "依赖方"
           }
         },
         "zh-Hant": {
@@ -76941,7 +77327,7 @@
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Carico dipendenze…"
+            "value": "Carico pacchetti dipendenti…"
           }
         },
         "ja": {
@@ -77001,7 +77387,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "加载依赖…"
+            "value": "加载依赖方…"
           }
         },
         "zh-Hant": {
@@ -78740,7 +79126,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Installed As"
+            "value": "安装为"
           }
         },
         "zh-Hant": {
@@ -79114,7 +79500,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "%@ 已锁定版本，不会被更新"
+            "value": "%@ 已锁定版本，不会被更新。"
           }
         },
         "zh-Hant": {
@@ -79613,7 +79999,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "由于 Cork 无权访问您的应用程序文件夹，只能获取与 Cask 相关的元数据大小，而无法获取实际应用程序的大小。"
+            "value": "有时候，Cork 可能无法访问实际的应用程序。此时会计算包含应用链接的文件夹大小。"
           }
         },
         "zh-Hant": {
@@ -79861,7 +80247,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cask"
+            "value": "图形化应用"
           }
         },
         "zh-Hant": {
@@ -79985,7 +80371,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Formula"
+            "value": "命令行工具"
           }
         },
         "zh-Hant": {
@@ -80048,8 +80434,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Package List"
+            "state": "translated",
+            "value": "Lista Pacchetti"
           }
         },
         "ja": {
@@ -80108,8 +80494,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "Package List"
+            "state": "translated",
+            "value": "软件包列表"
           }
         },
         "zh-Hant": {
@@ -80855,7 +81241,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cask"
+            "value": "图形化应用"
           }
         },
         "zh-Hant": {
@@ -80981,7 +81367,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Formula"
+            "value": "命令行工具"
           }
         },
         "zh-Hant": {
@@ -81353,7 +81739,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tap"
+            "value": "Tap（扩展仓库）"
           }
         },
         "zh-Hant": {
@@ -81477,7 +81863,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "加载服务信息..."
+            "value": "加载服务信息…"
           }
         },
         "zh-Hant": {
@@ -81856,7 +82242,7 @@
               "other": {
                 "stringUnit": {
                   "state": "translated",
-                  "value": "您有 %lld 个运行中服务"
+                  "value": "你有 %lld 个运行中服务"
                 }
               }
             }
@@ -82374,7 +82760,7 @@
               "other": {
                 "stringUnit": {
                   "state": "translated",
-                  "value": "您有 %lld 个服务存在错误"
+                  "value": "你有 %lld 个服务存在错误"
                 }
               }
             }
@@ -82892,7 +83278,7 @@
               "other": {
                 "stringUnit": {
                   "state": "translated",
-                  "value": "你有 %lld 个已停止服务"
+                  "value": "你有 %lld 个未启动的服务"
                 }
               }
             }
@@ -83155,7 +83541,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "加载服务..."
+            "value": "加载服务…"
           }
         },
         "zh-Hant": {
@@ -83782,7 +84168,7 @@
               "other": {
                 "stringUnit": {
                   "state": "translated",
-                  "value": "你有 %lld 个状态未知服务"
+                  "value": "你有 %lld 个状态未知的服务"
                 }
               }
             }
@@ -86481,7 +86867,7 @@
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Per usare i servizi, aggiorna la tua installazione di Homebrew facendo clic sul tasto sottostante. Se non funziona, aggiorna usando il Terminale."
+            "value": "Per usare i servizi, aggiorna la tua installazione di Homebrew facendo clic sul tasto sottostante.\nSe non funziona, aggiorna usando il Terminale."
           }
         },
         "ja": {
@@ -87970,8 +88356,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Homebrew environment variables"
+            "state": "translated",
+            "value": "Variabili d'ambiente Homebrew"
           }
         },
         "ja": {
@@ -88030,8 +88416,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "Homebrew environment variables"
+            "state": "translated",
+            "value": "Homebrew 环境变量"
           }
         },
         "zh-Hant": {
@@ -88094,8 +88480,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Show variables inherited from the Cork process"
+            "state": "translated",
+            "value": "Mostra variabili ereditate dal processo di Cork"
           }
         },
         "ja": {
@@ -88154,8 +88540,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "Show variables inherited from the Cork process"
+            "state": "translated",
+            "value": "显示继承自 Cork 进程的变量"
           }
         },
         "zh-Hant": {
@@ -88218,8 +88604,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Show mandatory variables"
+            "state": "translated",
+            "value": "Mostra variabili obbligatorie"
           }
         },
         "ja": {
@@ -88278,8 +88664,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "Show mandatory variables"
+            "state": "translated",
+            "value": "显示强制变量"
           }
         },
         "zh-Hant": {
@@ -88342,8 +88728,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Show variables inherited from your user"
+            "state": "translated",
+            "value": "Mostra variabili ereditate dal tuo utente"
           }
         },
         "ja": {
@@ -88402,8 +88788,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "Show variables inherited from your user"
+            "state": "translated",
+            "value": "显示继承自用户账户的变量"
           }
         },
         "zh-Hant": {
@@ -88467,8 +88853,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Key:"
+            "state": "translated",
+            "value": "Chiave:"
           }
         },
         "ja": {
@@ -88527,8 +88913,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "Key:"
+            "state": "translated",
+            "value": "键："
           }
         },
         "zh-Hant": {
@@ -88592,7 +88978,7 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
+            "state": "translated",
             "value": "HOMEBREW_HOME"
           }
         },
@@ -88652,7 +89038,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
+            "state": "translated",
             "value": "HOMEBREW_HOME"
           }
         },
@@ -88717,8 +89103,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Value:"
+            "state": "translated",
+            "value": "Valore:"
           }
         },
         "ja": {
@@ -88777,8 +89163,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "Value:"
+            "state": "translated",
+            "value": "值："
           }
         },
         "zh-Hant": {
@@ -88842,8 +89228,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Where\\ the\\ heart\\ is"
+            "state": "translated",
+            "value": "Dove\\ è\\ il\\ cuore"
           }
         },
         "ja": {
@@ -88902,8 +89288,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "Where\\ the\\ heart\\ is"
+            "state": "translated",
+            "value": "心\\ 之\\ 所\\ 在"
           }
         },
         "zh-Hant": {
@@ -88967,8 +89353,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Custom Environment Variables"
+            "state": "translated",
+            "value": "Variabili d'ambiente personalizzate"
           }
         },
         "ja": {
@@ -89027,8 +89413,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "Custom Environment Variables"
+            "state": "translated",
+            "value": "自定义环境变量"
           }
         },
         "zh-Hant": {
@@ -89091,8 +89477,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Inherited variables"
+            "state": "translated",
+            "value": "Variabili ereditate"
           }
         },
         "ja": {
@@ -89151,8 +89537,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "Inherited variables"
+            "state": "translated",
+            "value": "进程继承变量"
           }
         },
         "zh-Hant": {
@@ -89215,8 +89601,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Key"
+            "state": "translated",
+            "value": "Chiave"
           }
         },
         "ja": {
@@ -89275,8 +89661,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "Key"
+            "state": "translated",
+            "value": "键"
           }
         },
         "zh-Hant": {
@@ -89339,8 +89725,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Mandatory variables"
+            "state": "translated",
+            "value": "Variabili obbligatorie"
           }
         },
         "ja": {
@@ -89399,8 +89785,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "Mandatory variables"
+            "state": "translated",
+            "value": "强制变量"
           }
         },
         "zh-Hant": {
@@ -89463,8 +89849,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "User-inherited variables"
+            "state": "translated",
+            "value": "Variabili ereditate dall'utente"
           }
         },
         "ja": {
@@ -89523,8 +89909,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "User-inherited variables"
+            "state": "translated",
+            "value": "用户继承变量"
           }
         },
         "zh-Hant": {
@@ -89587,8 +89973,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Value"
+            "state": "translated",
+            "value": "Valore"
           }
         },
         "ja": {
@@ -89647,8 +90033,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "Value"
+            "state": "translated",
+            "value": "值"
           }
         },
         "zh-Hant": {
@@ -89711,8 +90097,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Table"
+            "state": "translated",
+            "value": "Tavola"
           }
         },
         "ja": {
@@ -89771,8 +90157,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "Table"
+            "state": "translated",
+            "value": "表格"
           }
         },
         "zh-Hant": {
@@ -89835,8 +90221,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Text"
+            "state": "translated",
+            "value": "Testo"
           }
         },
         "ja": {
@@ -89895,8 +90281,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "Text"
+            "state": "translated",
+            "value": "文本"
           }
         },
         "zh-Hant": {
@@ -89959,8 +90345,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Using %lld variables"
+            "state": "translated",
+            "value": "Usando %lld variabili"
           }
         },
         "ja": {
@@ -90019,8 +90405,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "Using %lld variables"
+            "state": "translated",
+            "value": "使用 %lld 个变量"
           }
         },
         "zh-Hant": {
@@ -90083,8 +90469,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Environment Variables"
+            "state": "translated",
+            "value": "Variabili d'ambiente"
           }
         },
         "ja": {
@@ -90143,8 +90529,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "Environment Variables"
+            "state": "translated",
+            "value": "环境变量"
           }
         },
         "zh-Hant": {
@@ -90704,7 +91090,7 @@
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "%@ non è un eseguibile di Homebrew"
+            "value": "%@ non è un eseguibile di Homebrew."
           }
         },
         "ja": {
@@ -90764,7 +91150,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "%@ 不是 Homebrew 可执行文件"
+            "value": "%@ 不是 Homebrew 可执行文件。"
           }
         },
         "zh-Hant": {
@@ -90828,7 +91214,7 @@
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Il file selezionato non è un eseguibile"
+            "value": "Il file selezionato non è un eseguibile."
           }
         },
         "ja": {
@@ -90888,7 +91274,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "选中的不是可执行文件"
+            "value": "选中的不是可执行文件。"
           }
         },
         "zh-Hant": {
@@ -92006,7 +92392,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hide when all adoptable apps are excluded"
+            "value": "当所有可接管应用都被排除时隐藏"
           }
         },
         "zh-Hant": {
@@ -92130,7 +92516,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "App adoption:"
+            "value": "应用接管:"
           }
         },
         "zh-Hant": {
@@ -92256,7 +92642,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Find external apps that can be added to Homebrew"
+            "value": "寻找可添加到 Homebrew 的外部应用"
           }
         },
         "zh-Hant": {
@@ -93631,6 +94017,503 @@
           "stringUnit": {
             "state": "translated",
             "value": "一般"
+          }
+        }
+      }
+    },
+    "settings.general.appearance": {
+      "extractionState": "stale",
+      "localizations": {
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vzhled:"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Appearance:"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Appearance:"
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Appearance:"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Appearance:"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Appearance:"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Appearance:"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Appearance:"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apparenza:"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Appearance:"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Appearance:"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Appearance:"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Appearance:"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Appearance:"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Appearance:"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Appearance:"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Appearance:"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Appearance:"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "外观："
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Appearance:"
+          }
+        }
+      }
+    },
+    "settings.general.appearance.forced-dark": {
+      "localizations": {
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tmavý"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Dark"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dark"
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Dark"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Dark"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Dark"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Dark"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Dark"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scuro"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Dark"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Dark"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Dark"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Dark"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Dark"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Dark"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Dark"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Dark"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Dark"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "深色"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Dark"
+          }
+        }
+      }
+    },
+    "settings.general.appearance.forced-light": {
+      "localizations": {
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Světlý"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Light"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Light"
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Light"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Light"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Light"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Light"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Light"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chiaro"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Light"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Light"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Light"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Light"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Light"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Light"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Light"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Light"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Light"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "浅色"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Light"
+          }
+        }
+      }
+    },
+    "settings.general.appearance.system": {
+      "localizations": {
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automatický"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "new",
+            "value": "System"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "System"
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "new",
+            "value": "System"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "new",
+            "value": "System"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "new",
+            "value": "System"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "new",
+            "value": "System"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "new",
+            "value": "System"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sistema"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "new",
+            "value": "System"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "new",
+            "value": "System"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "new",
+            "value": "System"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "new",
+            "value": "System"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "new",
+            "value": "System"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "new",
+            "value": "System"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "new",
+            "value": "System"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "new",
+            "value": "System"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "new",
+            "value": "System"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "跟随系统"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "new",
+            "value": "System"
           }
         }
       }
@@ -95862,7 +96745,7 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "完成"
+            "value": "完整"
           }
         }
       }
@@ -97221,7 +98104,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "显示依赖搜索框 "
+            "value": "显示依赖搜索框"
           }
         },
         "zh-Hant": {
@@ -98598,6 +99481,130 @@
         }
       }
     },
+    "settings.install-uninstall.expand-outdated-packages-list-by-default.toggle": {
+      "localizations": {
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automaticky otevírat seznam zastaralých balíčků"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Expand list of outdated packages by default"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Expand list of outdated packages by default"
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Expand list of outdated packages by default"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Expand list of outdated packages by default"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Expand list of outdated packages by default"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Expand list of outdated packages by default"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Expand list of outdated packages by default"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Espandi lista dei pacchetti obsoleti di default"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Expand list of outdated packages by default"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Expand list of outdated packages by default"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Expand list of outdated packages by default"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Expand list of outdated packages by default"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Expand list of outdated packages by default"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Expand list of outdated packages by default"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Expand list of outdated packages by default"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Expand list of outdated packages by default"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Expand list of outdated packages by default"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "默认展开可更新软件包列表"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Expand list of outdated packages by default"
+          }
+        }
+      }
+    },
     "settings.install-uninstall.include-greedy-packages.toggle": {
       "localizations": {
         "cs": {
@@ -99333,7 +100340,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "关闭自动清理可能会破坏你的 Homebrew 安装。"
+            "value": "关闭自动清理可能会导致 Homebrew 损坏。"
           }
         },
         "zh-Hant": {
@@ -99457,7 +100464,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "你确定要禁用自动清理吗？"
+            "value": "确定要禁用自动清理吗？"
           }
         },
         "zh-Hant": {
@@ -99521,7 +100528,7 @@
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Disattivare la pulizia automatica rende l’installazione dei pacchetti più veloce, ma fa sì che Homebrew sia più lento in generale.\nDisattivare questa opzione potrebbe compromettere la tua installazione di Homebrew.\nQuesta opzione controlla anche la pulizia automatica che avviene dopo 30 giorni di mancato utilizzo di Homebrew."
+            "value": "Disattivare la pulizia automatica rende l’installazione dei pacchetti più veloce,\nma fa sì che Homebrew sia più lento in generale.\nDisattivare questa opzione potrebbe compromettere la tua installazione di Homebrew.\nQuesta opzione controlla anche la pulizia automatica che avviene\ndopo 30 giorni di mancato utilizzo di Homebrew."
           }
         },
         "ja": {
@@ -99581,7 +100588,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "禁用清理功能可加快软件包安装速度，\n但会降低 Homebrew 的整体性能。\n禁用此选项可能会损坏您的 Homebrew 安装。\n此选项还控制在您超过 30 天未使用 Homebrew 后的自动清理。"
+            "value": "禁用清理功能可加快软件包安装速度，\n但会降低 Homebrew 的整体性能。\n禁用此选项可能会导致 Homebrew 损坏。\n此选项还控制自动清理功能，\n在你超过 30 天未使用 Homebrew 时将执行自动清理。"
           }
         },
         "zh-Hant": {
@@ -100639,7 +101646,7 @@
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "La purga rimuove tutti i file associati a un pacchetto. Ciò può comportare la rimozione di file condivisi e compromettere gli altri pacchetti."
+            "value": "La purga rimuove tutti i file associati a un pacchetto.\nCiò può comportare la rimozione di file condivisi e compromettere gli altri pacchetti."
           }
         },
         "ja": {
@@ -100699,7 +101706,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "彻底删除会移除与软件包相关的所有文件。\n这可能会删除共享文件并损坏其他软件包。"
+            "value": "清除会移除与软件包相关的所有文件。\n这可能会删除共享文件并损坏其他软件包。"
           }
         },
         "zh-Hant": {
@@ -102195,7 +103202,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "App adoption results"
+            "value": "应用接管结果"
           }
         },
         "zh-Hant": {
@@ -103807,7 +104814,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "想要定制你的 Cork 体验吗？"
+            "value": "想要如何定制你的 Cork 体验？"
           }
         },
         "zh-Hant": {
@@ -105547,7 +106554,7 @@
               "other": {
                 "stringUnit": {
                   "state": "translated",
-                  "value": "您已添加 %lld 个 Tap"
+                  "value": "已添加 %lld 个扩展仓库"
                 }
               }
             }
@@ -105686,7 +106693,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tap 提供额外的软件包"
+            "value": "扩展仓库提供额外的软件包"
           }
         },
         "zh-Hant": {
@@ -105749,8 +106756,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Cork needs additional permissions to work"
+            "state": "translated",
+            "value": "Cork ha bisogno di permessi aggiuntivi per funzionare"
           }
         },
         "ja": {
@@ -105809,8 +106816,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "Cork needs additional permissions to work"
+            "state": "translated",
+            "value": "Cork 需要额外的权限才能正常运行"
           }
         },
         "zh-Hant": {
@@ -106185,7 +107192,7 @@
               "other": {
                 "stringUnit": {
                   "state": "translated",
-                  "value": "There are %lld installed apps that can be added to Homebrew"
+                  "value": "有 %lld 个已安装的应用可以添加到 Homebrew"
                 }
               }
             }
@@ -106575,7 +107582,7 @@
               "other": {
                 "stringUnit": {
                   "state": "translated",
-                  "value": "There are %lld additional apps that are ignored"
+                  "value": "有 %lld 个额外的应用被忽略"
                 }
               }
             }
@@ -106963,7 +107970,7 @@
               "other": {
                 "stringUnit": {
                   "state": "translated",
-                  "value": "There are %lld ignored adoptable apps"
+                  "value": "有 %lld 个已忽略的可接管应用"
                 }
               }
             }
@@ -107726,7 +108733,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Homebrew 正在收集各种匿名化数据，例如你安装了哪些软件包"
+            "value": "Homebrew 会收集各种匿名化数据，例如你安装了哪些软件包"
           }
         },
         "zh-Hant": {
@@ -108098,7 +109105,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "这些文件是已完成安装软件包的残留。它们可以被安全地移除"
+            "value": "这些文件是已完成安装的软件包残留，它们可以被安全地移除。"
           }
         },
         "zh-Hant": {
@@ -108518,16 +109525,22 @@
         "it": {
           "variations": {
             "plural": {
+              "many": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Homebrew ha riportato %lld problemi con sé stesso"
+                }
+              },
               "one": {
                 "stringUnit": {
-                  "state": "new",
-                  "value": "Homebrew reported %lld issue with itself"
+                  "state": "translated",
+                  "value": "Homebrew ha riportato %lld problema con sé stesso"
                 }
               },
               "other": {
                 "stringUnit": {
-                  "state": "new",
-                  "value": "Homebrew reported %lld issues with itself"
+                  "state": "translated",
+                  "value": "Homebrew ha riportato %lld problemi con sé stesso"
                 }
               }
             }
@@ -108700,14 +109713,14 @@
             "plural": {
               "one": {
                 "stringUnit": {
-                  "state": "new",
-                  "value": "Homebrew reported %lld issue with itself"
+                  "state": "translated",
+                  "value": "Homebrew 报告了 %lld 个自身的问题"
                 }
               },
               "other": {
                 "stringUnit": {
-                  "state": "new",
-                  "value": "Homebrew reported %lld issues with itself"
+                  "state": "translated",
+                  "value": "Homebrew 报告了 %lld 个自身的问题"
                 }
               }
             }
@@ -109095,7 +110108,7 @@
               "other": {
                 "stringUnit": {
                   "state": "translated",
-                  "value": "您已安装 %lld 个 Cask"
+                  "value": "已安装 %lld 个 Cask"
                 }
               }
             }
@@ -109613,7 +110626,7 @@
               "other": {
                 "stringUnit": {
                   "state": "translated",
-                  "value": "您已安装 %lld 个 Formula"
+                  "value": "已安装 %lld 个 Formula"
                 }
               }
             }
@@ -110189,8 +111202,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Issues with Homebrew"
+            "state": "translated",
+            "value": "Problemi con Homebrew"
           }
         },
         "ja": {
@@ -110249,8 +111262,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "Issues with Homebrew"
+            "state": "translated",
+            "value": "Homebrew 问题"
           }
         },
         "zh-Hant": {
@@ -110313,8 +111326,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Packages"
+            "state": "translated",
+            "value": "Pacchetti"
           }
         },
         "ja": {
@@ -110373,8 +111386,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "Packages"
+            "state": "translated",
+            "value": "软件包"
           }
         },
         "zh-Hant": {
@@ -110437,8 +111450,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Recommendations"
+            "state": "translated",
+            "value": "Consigli"
           }
         },
         "ja": {
@@ -110497,8 +111510,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "Recommendations"
+            "state": "translated",
+            "value": "推荐事项"
           }
         },
         "zh-Hant": {
@@ -113966,7 +114979,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "可更新的不受管理软件包"
+            "value": "可更新的未管理软件包"
           }
         },
         "zh-Hant": {
@@ -114154,7 +115167,7 @@
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dopo  fatto clic su “Apri “Terminale, usa ⌘+V per incollare il comando che Cork ha copiato per te, poi premi Invio (↩).\nSe non è stato copiato nessun comando, scrivi “brew update” e premi Invio (↩)."
+            "value": "Dopo aver fatto clic su “Apri “Terminale, usa ⌘+V per incollare il comando che Cork ha copiato per te, poi premi Invio (↩).\nSe non è stato copiato nessun comando, scrivi “brew update” e premi Invio (↩)."
           }
         },
         "ja": {
@@ -114214,7 +115227,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "点击「打开终端」后，使用 ⌘+V 粘贴 Cork 为您复制的命令，然后按回车键（↩）。\n如果没有复制命令，请手动输入「brew update」命令并按回车键（↩）。"
+            "value": "点击「打开终端」后，使用 ⌘+V 粘贴 Cork 复制的命令，然后按回车键（↩）。\n如果没有复制到命令，请手动输入「brew update」命令并按回车键（↩）。"
           }
         },
         "zh-Hant": {
@@ -114586,7 +115599,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "大多数为 Cask"
+            "value": "大多数为图形化应用（Cask）"
           }
         },
         "zh-Hant": {
@@ -114710,7 +115723,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "仅含 Cask"
+            "value": "仅含图形化应用（Cask）"
           }
         },
         "zh-Hant": {
@@ -114834,7 +115847,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "大多数为 Formula"
+            "value": "大多数为命令行工具（Formula）"
           }
         },
         "zh-Hant": {
@@ -114958,7 +115971,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "仅含 Formula"
+            "value": "仅含命令行工具（Formula）"
           }
         },
         "zh-Hant": {
@@ -115330,7 +116343,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "包含 Cask"
+            "value": "包含的 Cask"
           }
         },
         "zh-Hant": {
@@ -115454,7 +116467,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "包含 Formula"
+            "value": "包含的 Formula"
           }
         },
         "zh-Hant": {
@@ -115579,7 +116592,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "包含软件包"
+            "value": "包含的软件包"
           }
         },
         "zh-Hant": {
@@ -115827,7 +116840,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "加载 Tap 信息…"
+            "value": "加载扩展仓库信息…"
           }
         },
         "zh-Hant": {
@@ -115953,7 +116966,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "%@ 是一个官方 Tap。\n其中的软件包都经过审查以确保安全。"
+            "value": "%@ 是一个官方扩展仓库。\n其中的软件包都经过审查以确保安全。"
           }
         },
         "zh-Hant": {
@@ -116264,8 +117277,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "%@ is managed by Speakeasy, a solution by Graham Hall designed to make Homebrew better. Speakeasy helps us load Taps and Packages much faster, load their descriptions more efficiently, and decouple our community from the worsening state of Homebrew.\nSee Acknowledged Contributors for more information on Graham."
+            "state": "translated",
+            "value": "%@ è gestito da Speakeasy, una soluzione di Graham Hall progettate per rendere Homebrew migliore. Speakeasy ci aiuta a caricare i Tap e i pacchetti molto più velocemente, caricare le loro descrizioni in modo più efficiente, e a separare la nostra community dal peggioramento della situazione di Homebrew.\nVedi Contributori Riconisciuti per più informazioni su Graham."
           }
         },
         "ja": {
@@ -116324,8 +117337,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "%@ is managed by Speakeasy, a solution by Graham Hall designed to make Homebrew better. Speakeasy helps us load Taps and Packages much faster, load their descriptions more efficiently, and decouple our community from the worsening state of Homebrew.\nSee Acknowledged Contributors for more information on Graham."
+            "state": "translated",
+            "value": "%@ 由 Speakeasy 管理。Speakeasy 是 Graham Hall 为改进 Homebrew 而设计的解决方案，能让我们更快地加载扩展仓库和软件包、更高效地读取它们的简介，并让我们的社区摆脱 Homebrew 日益恶化的状况。\n有关 Graham 的更多信息，请参阅“致谢”。"
           }
         },
         "zh-Hant": {
@@ -116772,8 +117785,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Installing updates..."
+            "state": "translated",
+            "value": "Installando aggiornamenti..."
           }
         },
         "ja": {
@@ -116832,8 +117845,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "Installing updates..."
+            "state": "translated",
+            "value": "安装更新中..."
           }
         },
         "zh-Hant": {
@@ -117331,7 +118344,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "更新过程中出现了一些错误。\n请查看下方信息获取详情"
+            "value": "更新过程中出现了一些错误。\n检查以下内容以获取更多信息"
           }
         },
         "zh-Hant": {
@@ -117396,7 +118409,7 @@
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "È richiesta un’azione per terminare l’aggiornamento"
+            "value": "Azione necessaria per finire qualunque cosa"
           }
         },
         "ja": {
@@ -117456,7 +118469,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "需要采取行动以完成更新"
+            "value": "需要手动操作以完成更新"
           }
         },
         "zh-Hant": {
@@ -117581,7 +118594,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "某些软件包只能通过终端更新\n点击下方「在终端中继续」\n使用 ⌘+V 粘贴命令，然后按 ↩（回车）执行命令并按提示操作\n命令完成后，返回 Cork"
+            "value": "某些软件包只能通过终端更新\n点击下方「在终端中继续」\n使用 ⌘+V 粘贴命令，然后按 ↩ （回车）执行命令并按提示操作\n命令完成后，返回 Cork"
           }
         },
         "zh-Hant": {
@@ -117646,8 +118659,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Unsuccessful updates"
+            "state": "translated",
+            "value": "Aggiornamenti sena successo"
           }
         },
         "ja": {
@@ -117706,8 +118719,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "Unsuccessful updates"
+            "state": "translated",
+            "value": "升级失败"
           }
         },
         "zh-Hant": {
@@ -117772,8 +118785,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Some updates were not successful.\nCheck below for more information on which packages couldn’t be updated, and why those updates failed."
+            "state": "translated",
+            "value": "Alcuni aggiornamenti non hanno avuto successo.\nControlla di seguito per più informazioni sui pacchetti che non sono stati aggiornati, e sul perché questi aggiornamenti hanno fallito."
           }
         },
         "ja": {
@@ -117832,8 +118845,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "Some updates were not successful.\nCheck below for more information on which packages couldn’t be updated, and why those updates failed."
+            "state": "translated",
+            "value": "一些升级没有成功。\n检查以下内容以获取更多信息：哪些包无法升级，以及为什么更新失败。"
           }
         },
         "zh-Hant": {
@@ -117898,8 +118911,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Couldn’t update some packages"
+            "state": "translated",
+            "value": "Impossibile aggiornare alcuni pacchetti"
           }
         },
         "ja": {
@@ -117958,8 +118971,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "Couldn’t update some packages"
+            "state": "translated",
+            "value": "无法升级某些软件包"
           }
         },
         "zh-Hant": {
@@ -118520,8 +119533,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Updating package (%1$lld/%2$lld)"
+            "state": "translated",
+            "value": "Aggiornanto pacchetto (%1$lld/%2$lld)"
           }
         },
         "ja": {
@@ -118580,8 +119593,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "Updating package (%1$lld/%2$lld)"
+            "state": "translated",
+            "value": "升级软件包 (%1$lld/%2$lld)"
           }
         },
         "zh-Hant": {
@@ -118768,8 +119781,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Updating package…"
+            "state": "translated",
+            "value": "Aggiornando pacchetto…"
           }
         },
         "ja": {
@@ -118828,8 +119841,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "Updating package…"
+            "state": "translated",
+            "value": "升级软件包…"
           }
         },
         "zh-Hant": {
@@ -119264,8 +120277,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Updating packages"
+            "state": "translated",
+            "value": "Aggiornando pacchetti"
           }
         },
         "ja": {
@@ -119324,8 +120337,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "Updating packages"
+            "state": "translated",
+            "value": "升级软件包"
           }
         },
         "zh-Hant": {
@@ -119390,8 +120403,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Unexpected Homebrew outputs"
+            "state": "translated",
+            "value": "Output di Homebrew inaspettati"
           }
         },
         "ja": {
@@ -119450,8 +120463,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "Unexpected Homebrew outputs"
+            "state": "translated",
+            "value": "意外的 Homebrew 输出"
           }
         },
         "zh-Hant": {
@@ -119516,8 +120529,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "The updating process encountered some outputs it did not expect.\nThis does not necessarily mean the update was not successful. See the unexpected outputs below and decide if they seem serious."
+            "state": "translated",
+            "value": "Il processo di aggiornamento ha incontrato alcuni output inaspettati.\nCiò non significa necessariamente che l'aggiornamento non abbia avuto successo. Vedi gli output inaspettati di seguito e decidi se sembrano seri."
           }
         },
         "ja": {
@@ -119576,8 +120589,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "The updating process encountered some outputs it did not expect.\nThis does not necessarily mean the update was not successful. See the unexpected outputs below and decide if they seem serious."
+            "state": "translated",
+            "value": "升级过程遇到一些意外的 Homebrew 输出。\n这并不一定意味着升级失败。检查以下意外输出内容，并判断它们是否严重。"
           }
         },
         "zh-Hant": {
@@ -119642,8 +120655,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Encountered unexpected Homebrew outputs"
+            "state": "translated",
+            "value": "Sono stati incontrati output inaspettati di Homebrew"
           }
         },
         "ja": {
@@ -119702,8 +120715,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "Encountered unexpected Homebrew outputs"
+            "state": "translated",
+            "value": "遇到意外的 Homebrew 输出"
           }
         },
         "zh-Hant": {
@@ -120640,8 +121653,8 @@
         },
         "it": {
           "stringUnit": {
-            "state": "new",
-            "value": "Downgrade Cork"
+            "state": "translated",
+            "value": "Porta Cork a una versione precedente"
           }
         },
         "ja": {
@@ -120700,8 +121713,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "new",
-            "value": "Downgrade Cork"
+            "state": "translated",
+            "value": "降级 Cork"
           }
         },
         "zh-Hant": {
